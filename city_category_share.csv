@@ -1,0 +1,127 @@
+city,category_name,net_revenue,pct_of_city
+Ahmedabad,Electronics,2439167.22,30.0
+Ahmedabad,Clothing,1515160.78,18.7
+Ahmedabad,Beauty and Health,1308088.91,16.1
+Ahmedabad,Home & Kitchen,849879.53,10.5
+Ahmedabad,Sports & Fitness,764638.93,9.4
+Ahmedabad,Books,414333.87,5.1
+Ahmedabad,Other,288045.23,3.5
+Ahmedabad,Pet Care,270328.93,3.3
+Ahmedabad,Toys & Games,269351.08,3.3
+Bangalore,Electronics,7033777.39,29.8
+Bangalore,Clothing,4591271.76,19.4
+Bangalore,Beauty and Health,3684299.51,15.6
+Bangalore,Sports & Fitness,2428618.37,10.3
+Bangalore,Home & Kitchen,2335595.01,9.9
+Bangalore,Books,1227293.16,5.2
+Bangalore,Other,906123.19,3.8
+Bangalore,Toys & Games,737129.03,3.1
+Bangalore,Pet Care,685950.06,2.9
+Chennai,Electronics,4032374.27,31.9
+Chennai,Clothing,2466995.81,19.5
+Chennai,Beauty and Health,1886081.29,14.9
+Chennai,Sports & Fitness,1262768.49,10.0
+Chennai,Home & Kitchen,1205072.72,9.5
+Chennai,Books,640047.24,5.1
+Chennai,Other,477309.93,3.8
+Chennai,Toys & Games,357940.46,2.8
+Chennai,Pet Care,312038.58,2.5
+Dehradun,Electronics,495444.63,31.6
+Dehradun,Clothing,325403.3,20.7
+Dehradun,Beauty and Health,212149.06,13.5
+Dehradun,Home & Kitchen,168314.21,10.7
+Dehradun,Sports & Fitness,154072.85,9.8
+Dehradun,Books,69249.06,4.4
+Dehradun,Other,57611.62,3.7
+Dehradun,Pet Care,52510.22,3.3
+Dehradun,Toys & Games,35109.05,2.2
+Delhi,Electronics,9188725.49,29.5
+Delhi,Clothing,6310198.44,20.3
+Delhi,Beauty and Health,4657877.57,15.0
+Delhi,Sports & Fitness,3253343.49,10.5
+Delhi,Home & Kitchen,3134502.67,10.1
+Delhi,Books,1543346.27,5.0
+Delhi,Other,1269321.09,4.1
+Delhi,Pet Care,897951.45,2.9
+Delhi,Toys & Games,856889.35,2.8
+Hyderabad,Electronics,4732913.31,29.9
+Hyderabad,Clothing,3131016.02,19.8
+Hyderabad,Beauty and Health,2399570.53,15.2
+Hyderabad,Sports & Fitness,1629424.69,10.3
+Hyderabad,Home & Kitchen,1602758.28,10.1
+Hyderabad,Books,766226.66,4.8
+Hyderabad,Other,661823.96,4.2
+Hyderabad,Pet Care,469838.09,3.0
+Hyderabad,Toys & Games,426220.86,2.7
+Jaipur,Electronics,1459413.48,30.0
+Jaipur,Clothing,932844.71,19.2
+Jaipur,Beauty and Health,754719.57,15.5
+Jaipur,Home & Kitchen,488389.01,10.1
+Jaipur,Sports & Fitness,435048.65,9.0
+Jaipur,Books,267007.07,5.5
+Jaipur,Other,192433.85,4.0
+Jaipur,Toys & Games,183236.6,3.8
+Jaipur,Pet Care,143553.18,3.0
+Kolkata,Electronics,2342440.88,30.0
+Kolkata,Clothing,1436391.98,18.4
+Kolkata,Beauty and Health,1171696.54,15.0
+Kolkata,Sports & Fitness,883303.84,11.3
+Kolkata,Home & Kitchen,801068.55,10.3
+Kolkata,Books,424487.14,5.4
+Kolkata,Other,305821.04,3.9
+Kolkata,Pet Care,237811.67,3.0
+Kolkata,Toys & Games,205426.41,2.6
+Lucknow,Electronics,983566.15,30.1
+Lucknow,Clothing,585186.2,17.9
+Lucknow,Beauty and Health,478492.19,14.6
+Lucknow,Sports & Fitness,370497.79,11.3
+Lucknow,Home & Kitchen,361833.81,11.1
+Lucknow,Other,140474.33,4.3
+Lucknow,Books,136722.73,4.2
+Lucknow,Pet Care,135025.69,4.1
+Lucknow,Toys & Games,80874.36,2.5
+Mumbai,Electronics,9713419.54,30.3
+Mumbai,Clothing,6331129.39,19.7
+Mumbai,Beauty and Health,4887521.94,15.2
+Mumbai,Home & Kitchen,3278401.11,10.2
+Mumbai,Sports & Fitness,3270849.92,10.2
+Mumbai,Books,1550680.37,4.8
+Mumbai,Other,1272491.49,4.0
+Mumbai,Pet Care,951413.73,3.0
+Mumbai,Toys & Games,840638.72,2.6
+Other,Electronics,894151.63,29.0
+Other,Clothing,626638.64,20.3
+Other,Beauty and Health,539643.65,17.5
+Other,Sports & Fitness,345778.34,11.2
+Other,Home & Kitchen,282429.79,9.2
+Other,Books,118301.72,3.8
+Other,Other,102067.16,3.3
+Other,Pet Care,95186.24,3.1
+Other,Toys & Games,76704.61,2.5
+Pune,Electronics,3271285.47,30.0
+Pune,Clothing,2276610.51,20.9
+Pune,Beauty and Health,1691107.79,15.5
+Pune,Home & Kitchen,1064765.47,9.8
+Pune,Sports & Fitness,1010018.44,9.3
+Pune,Books,619312.79,5.7
+Pune,Other,407504.19,3.7
+Pune,Toys & Games,308014.23,2.8
+Pune,Pet Care,258740.06,2.4
+Srinagar,Electronics,420767.61,26.5
+Srinagar,Clothing,334120.72,21.1
+Srinagar,Beauty and Health,230169.73,14.5
+Srinagar,Sports & Fitness,178962.01,11.3
+Srinagar,Home & Kitchen,163909.68,10.3
+Srinagar,Books,80592.88,5.1
+Srinagar,Pet Care,65158.3,4.1
+Srinagar,Other,64957.45,4.1
+Srinagar,Toys & Games,47332.33,3.0
+Varanasi,Electronics,500265.74,28.7
+Varanasi,Clothing,371616.0,21.3
+Varanasi,Beauty and Health,291976.5,16.7
+Varanasi,Home & Kitchen,162281.4,9.3
+Varanasi,Sports & Fitness,157018.86,9.0
+Varanasi,Books,77872.82,4.5
+Varanasi,Other,66389.77,3.8
+Varanasi,Pet Care,62963.3,3.6
+Varanasi,Toys & Games,54203.77,3.1

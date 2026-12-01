@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/warehouse.db
+data/E-com.csv

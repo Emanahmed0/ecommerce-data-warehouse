@@ -1,0 +1,9 @@
+payment_method,orders,pct_of_orders,avg_net
+Credit Card,21871,40.2,2913.26
+Debit Card,13641,25.1,2916.89
+Net Banking,5418,10.0,2911.07
+International Card,2784,5.1,2891.28
+Cash on Delivery,2735,5.0,2848.83
+PhonePe UPI,2655,4.9,2969.28
+Paytm UPI,2645,4.9,2924.05
+Google Pay UPI,2638,4.9,2846.37

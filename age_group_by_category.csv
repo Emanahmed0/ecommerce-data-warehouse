@@ -1,0 +1,46 @@
+age_group,category_name,net_revenue,pct_of_age_group
+18-25,Electronics,14069702.9,30.0
+18-25,Clothing,9419666.01,20.1
+18-25,Beauty and Health,7358153.95,15.7
+18-25,Home & Kitchen,4640537.17,9.9
+18-25,Sports & Fitness,4503485.25,9.6
+18-25,Books,2284116.14,4.9
+18-25,Other,1814926.05,3.9
+18-25,Pet Care,1377313.12,2.9
+18-25,Toys & Games,1357819.37,2.9
+25-45,Electronics,19226997.74,30.1
+25-45,Clothing,12501781.06,19.5
+25-45,Beauty and Health,9672441.66,15.1
+25-45,Sports & Fitness,6584833.04,10.3
+25-45,Home & Kitchen,6579280.62,10.3
+25-45,Books,3194240.21,5.0
+25-45,Other,2466333.26,3.9
+25-45,Toys & Games,1881879.43,2.9
+25-45,Pet Care,1851129.06,2.9
+45-60,Electronics,9472108.34,29.9
+45-60,Clothing,6272943.15,19.8
+45-60,Beauty and Health,4749349.99,15.0
+45-60,Sports & Fitness,3454845.45,10.9
+45-60,Home & Kitchen,3055104.88,9.6
+45-60,Books,1622251.28,5.1
+45-60,Other,1344368.22,4.2
+45-60,Pet Care,902969.96,2.8
+45-60,Toys & Games,823340.3,2.6
+60 and above,Electronics,2280623.48,29.4
+60 and above,Clothing,1549959.74,20.0
+60 and above,Beauty and Health,1165606.92,15.0
+60 and above,Sports & Fitness,828100.4,10.7
+60 and above,Home & Kitchen,768030.93,9.9
+60 and above,Books,397303.01,5.1
+60 and above,Other,284733.28,3.7
+60 and above,Pet Care,269337.73,3.5
+60 and above,Toys & Games,207937.47,2.7
+under 18,Electronics,2458280.35,30.7
+under 18,Clothing,1490234.31,18.6
+under 18,Beauty and Health,1247842.24,15.6
+under 18,Home & Kitchen,856247.65,10.7
+under 18,Sports & Fitness,773080.54,9.7
+under 18,Books,437563.16,5.5
+under 18,Other,302013.51,3.8
+under 18,Pet Care,237719.63,3.0
+under 18,Toys & Games,208094.3,2.6
