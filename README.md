@@ -8,7 +8,7 @@ rejected rows, row-count reconciliation, automated tests, analytical SQL and an 
 
 **Data:** `E-com.csv` (55,000 transactions, 13 columns). It is not included here; it is the same file used in my
 [applied-statistics-ecommerce-analysis](https://github.com/Emanahmed0/applied-statistics-ecommerce-analysis)
-repository. Place it at `data/E-com.csv`. _[add the dataset's original source and licence]_
+repository. Got that dataset from a kaggle
 
 ## Architecture
 
